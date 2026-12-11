@@ -1,0 +1,6 @@
+# backup gerado pelo wipe.ps1 (se rodado dentro do repo)
+bluestacks-backup/
+
+# IDE
+.vscode/
+.idea/
